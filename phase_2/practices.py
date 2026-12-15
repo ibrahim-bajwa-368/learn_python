@@ -45,9 +45,9 @@ age = int(input("What is youre age : "))
 licence = input("Do you have a drivers license, yes or no : ")
 
 if age >= 18:
-    if license.lower() == "yes":
+    if licence.lower() == "yes":
         print("You can drive.")
-    if license.lower() == "no":
+    if licence.lower() == "no":
         print("You need a license to drive.")
 else:
     print("You are too young to drive.")
