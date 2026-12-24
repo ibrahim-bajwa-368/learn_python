@@ -27,5 +27,8 @@ elif the_hero_in_doomsday.lower() == "steve rogers":
 elif the_hero_in_doomsday.lower() == "dr.strange":
     print("He and wong got 0.5 SECONDS OF SCREEN TIME")
 
+elif the_hero_in_doomsday.lower() == "magneto":
+    print("Magnet's come to him")
+
 else:
     print("Either it's a hero not in doomsday, or i missed him")
