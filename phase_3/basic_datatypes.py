@@ -1,9 +1,9 @@
 """
 In Phase 3 we study the Built-in collection types
-1. list
-2. Tuples
-3. Dictionary
-4. Set
+ list            
+ Tuples          
+ Dictionary
+ Set
 
 These data types are used to store collection of data.
 Here in this file we'll disucss some difference of all these
