@@ -70,7 +70,7 @@ if 1000 in s:
 else:
     print("Not present")
 
-if 2 not in s:
+if 3 not in s:
     print("Not present")
 else:
     print("Present")
