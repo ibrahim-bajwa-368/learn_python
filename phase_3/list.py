@@ -149,7 +149,7 @@ if 8 in lis:
 else:
     print("Not Present")
 
-if 2 not in lis:
+if 3 not in lis:
     print("Not Present")
 else:
     print("Present")
