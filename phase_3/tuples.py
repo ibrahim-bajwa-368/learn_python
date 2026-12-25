@@ -107,7 +107,7 @@ if 1000 in tup:
 else:
     print("Not Present")
 
-if 2 not in tup:
+if 3 not in tup:
     print("Not Present")
 else:
     print("Present")
